@@ -1,6 +1,7 @@
 import Title from "./Title"
 import img from "../assets/photo.jpeg"
-import { CalendarSync, LetterText, Paintbrush, Section } from "lucide-react";
+import { CalendarSync, LetterText, Paintbrush } from "lucide-react";
+
 
 const aboutSections = [
     {
@@ -11,7 +12,7 @@ const aboutSections = [
     },
     {
         id: 2,
-        title: "Développeur Backend",
+        title: "Développeuse Backend",
         description: "Je maîtrise les bases du développement backend pour créer des APIs robustes.",
         icon: <CalendarSync className="text-primary scale-150" />,
     },
